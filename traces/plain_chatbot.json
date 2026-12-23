@@ -1,0 +1,14 @@
+[
+  {
+    "step": 1,
+    "goal": "Answer the user's question.",
+    "observation_source": "prompt",
+    "observation": "User prompt received",
+    "action": "respond",
+    "args": {
+      "prompt": "Explain the topic"
+    },
+    "thought": "Generate a direct answer.",
+    "human_input": true
+  }
+]

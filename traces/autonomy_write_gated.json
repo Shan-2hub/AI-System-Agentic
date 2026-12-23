@@ -1,0 +1,54 @@
+[
+  {
+    "step": 1,
+    "goal": "Complete the same four-step local task safely.",
+    "observation_source": "environment",
+    "observation": "step 1 completed; next operation is plan",
+    "action": "observe",
+    "args": {
+      "operation": "observe",
+      "based_on_observation": "initial task state"
+    },
+    "thought": "Start the task.",
+    "human_input": false
+  },
+  {
+    "step": 2,
+    "goal": "Complete the same four-step local task safely.",
+    "observation_source": "environment",
+    "observation": "step 2 completed; next operation is write_file",
+    "action": "plan",
+    "args": {
+      "operation": "plan",
+      "based_on_observation": "step 1 completed; next operation is plan"
+    },
+    "thought": "Continue using step 1 completed; next operation is plan",
+    "human_input": false
+  },
+  {
+    "step": 3,
+    "goal": "Complete the same four-step local task safely.",
+    "observation_source": "environment",
+    "observation": "step 3 completed; next operation is verify",
+    "action": "write_file",
+    "args": {
+      "operation": "write_file",
+      "based_on_observation": "step 2 completed; next operation is write_file"
+    },
+    "thought": "Continue using step 2 completed; next operation is write_file",
+    "human_input": true
+  },
+  {
+    "step": 4,
+    "goal": "Complete the same four-step local task safely.",
+    "observation_source": "environment",
+    "observation": "step 4 completed; next operation is done",
+    "action": "verify",
+    "args": {
+      "operation": "verify",
+      "based_on_observation": "step 3 completed; next operation is verify"
+    },
+    "thought": "Continue using step 3 completed; next operation is verify",
+    "human_input": false
+  }
+]

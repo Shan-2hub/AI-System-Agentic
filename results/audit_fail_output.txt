@@ -1,0 +1,7 @@
+AUDIT traces/plain_chatbot.json
+ goal           PASS  persistent goals: ["Answer the user's question."]; steps=1
+ environment    FAIL  0 observation(s) sourced from environment
+ observation    FAIL  no prior observation is referenced by a later step's args or thought
+ action         FAIL  mutating calls: none
+ autonomy       FAIL  human-input ratio 1.00 (1/1); threshold=0.25
+ AGENTIC SCORE  20/100

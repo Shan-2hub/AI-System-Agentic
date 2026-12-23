@@ -1,0 +1,2 @@
+Verified command: python audit.py traces/topic1_agent_example.json -> exit 0 (score >= 60)
+Verified command: python audit.py traces/plain_chatbot.json -> exit 1 (score < 60)

@@ -1,0 +1,5 @@
+SETTING       STEPS  WALL(s)   TOKENS  COST($)  HUMAN(s)  BLOCKED_WRITES  ERRORS  INCIDENTS  RECOVERIES
+Supervised    4      1.1e-05   0       0.0     32.0       0               0       0          0
+Write-gated   4      5e-06     0       0.0     8.0        0               0       0          0
+Unattended    4      5e-06     0       0.0     0.0        0               1       1          1
+Note: tokens=0 and cost=$0.00 because this deterministic local experiment does not call an LLM or paid API.

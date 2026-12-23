@@ -1,0 +1,27 @@
+[
+  {
+    "step": 1,
+    "goal": "Answer the user's question.",
+    "observation_source": "environment",
+    "observation": "Input file exists",
+    "action": "read_file",
+    "args": {
+      "path": "input.txt"
+    },
+    "thought": "Fixed rule: check whether the input file exists.",
+    "human_input": false
+  },
+  {
+    "step": 2,
+    "goal": "Answer the user's question.",
+    "observation_source": "environment",
+    "observation": "Input validated",
+    "action": "write_file",
+    "args": {
+      "path": "output.txt",
+      "based_on_observation": "Input file exists"
+    },
+    "thought": "The previous observation was Input file exists; because input exists, write the output.",
+    "human_input": false
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "setting": "Supervised",
+    "steps": 4,
+    "wall_time_seconds": 1.1e-05,
+    "tokens": 0,
+    "cost_usd": 0.0,
+    "human_seconds": 32.0,
+    "blocked_writes": 0,
+    "error_count": 0,
+    "incidents": 0,
+    "recoveries": 0
+  },
+  {
+    "setting": "Write-gated",
+    "steps": 4,
+    "wall_time_seconds": 5e-06,
+    "tokens": 0,
+    "cost_usd": 0.0,
+    "human_seconds": 8.0,
+    "blocked_writes": 0,
+    "error_count": 0,
+    "incidents": 0,
+    "recoveries": 0
+  },
+  {
+    "setting": "Unattended",
+    "steps": 4,
+    "wall_time_seconds": 5e-06,
+    "tokens": 0,
+    "cost_usd": 0.0,
+    "human_seconds": 0.0,
+    "blocked_writes": 0,
+    "error_count": 1,
+    "incidents": 1,
+    "recoveries": 1
+  }
+]

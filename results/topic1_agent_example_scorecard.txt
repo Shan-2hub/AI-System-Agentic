@@ -1,0 +1,7 @@
+AUDIT traces/topic1_agent_example.json
+ goal           PASS  persistent goals: ['Move the agent to target tile (4, 4).']; steps=9
+ environment    PASS  9 observation(s) sourced from environment
+ observation    PASS  step 2 references prior observation from step 1
+ action         PASS  mutating calls: ['move', 'move', 'move', 'move', 'move', 'move', 'move', 'move']
+ autonomy       PASS  human-input ratio 0.00 (0/9); threshold=0.25
+ AGENTIC SCORE  100/100
